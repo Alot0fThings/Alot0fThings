@@ -1,16 +1,11 @@
-## Hi there 👋
+## Projects
+- Chordle — interactive chord-guessing web app  
+  🔗 https://cs571-s26.github.io/p146/#/
+  
+-Built as part of CS571.
+- React frontend
+- API integration
+- State management
 
-<!--
-**Alot0fThings/Alot0fThings** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🔗 https://github.com/CS571-S26/p146 for repo
+  
